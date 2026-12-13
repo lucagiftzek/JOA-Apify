@@ -1,6 +1,6 @@
 # Employer-Direct Job Postings API (Job Opportunities API)
 
-Get **job postings straight from employers**: applicant-tracking systems (Greenhouse, Lever, Workday, Ashby, SmartRecruiters and many more), company career pages and public employment agencies. This Actor is the Apify edition of **Job Opportunities API (JOA)**: [jobopportunitiesapi.org](https://jobopportunitiesapi.org). The ledger holds over 2 million live job postings worldwide, over 500,000 of them in Europe (EU, EFTA and UK), read directly from 70 sources: 61 applicant tracking systems, 7 direct employer channels and 2 public employment services (live count: https://jobopportunitiesapi.org/coverage).
+Get **job postings straight from employers**: applicant-tracking systems (Greenhouse, Lever, Workday, Ashby, SmartRecruiters and many more), company career pages and public employment agencies. This Actor is the Apify edition of **Job Opportunities API (JOA)**: [jobopportunitiesapi.org](https://jobopportunitiesapi.org). The ledger holds about 2.5 million live job postings worldwide, over 500,000 of them in Europe (EU, EFTA and UK), read directly from 70 sources: 61 applicant tracking systems, 7 direct employer channels and 2 public employment services (live count: https://jobopportunitiesapi.org/coverage).
 
 - **No scraping at run time.** The Actor reads a continuously re-verified job ledger, so runs finish in seconds: no proxies, no blocked requests, no broken selectors.
 - **Every field says where it came from.** `field_sources` labels each field `published` (the employer said it), `inferred` (we derived it) or `absent`.
@@ -121,7 +121,7 @@ Each run writes a `SUMMARY` record to the key-value store with `next_cursor` whe
 
 Searches that match nothing cost nothing. A first run with the default input costs under 10 cents, and the Apify free plan's monthly credit covers well over a thousand job listings. Cap spending with **Max results** and Apify's **maximum cost per run**; the run stops as soon as either is reached.
 
-For steady monthly volumes, the direct REST API is cheaper per record, see the plans at [jobopportunitiesapi.org/pricing](https://jobopportunitiesapi.org/pricing). A free Explore key gives 1,000 records a month, and the first month of a monthly Starter or Growth plan is free with a company email address.
+For steady monthly volumes, the direct REST API is cheaper per record, see the plans at [jobopportunitiesapi.org/pricing](https://jobopportunitiesapi.org/pricing). A free Explore key gives 1,000 records a month, Solo is EUR 8.99 a month for 5,000 records, and the first month of a monthly Starter or Growth plan is free with a company email address.
 
 ## FAQ
 
